@@ -1,4 +1,3 @@
 <configs>
-  <!--<remove xpath="/entitygroups/entitygroup/entity[@name='zombieDemolition']"/>-->
-  <set xpath="/entitygroups/entitygroup/entity[@name='zombieDemolition']/@prob">0</set>
+  <setattribute xpath="/entitygroups/entitygroup/e[@n='zombieDemolition']" name="p">0</setattribute>
 </configs>

@@ -1,16 +1,22 @@
 <configs>
   <!-- Pine forest -->
-  <set xpath="/spawning/biome[@name='pine_forest']/spawn[@entitygroup='EnemyAnimalsForest']/@respawndelay">1.4</set>
+  <set xpath="/spawning/biome[@name='pine_forest']/spawn[@entitygroup='EnemyAnimalsForest']/@respawndelay">3.7,6.475,4.995,3.7,2.405,1.295</set>
 
   <!-- Burnt forest -->
-  <set xpath="/spawning/biome[@name='burnt_forest']/spawn[@entitygroup='EnemyAnimalsBurntForest']/@respawndelay">1.4</set>
-  
+  <set xpath="/spawning/biome[@name='burnt_forest']/spawn[@entitygroup='EnemyAnimalsBurntForestAny']/@respawndelay">3.6,6.3,4.86,3.6,2.34,1.26</set>
+  <set xpath="/spawning/biome[@name='burnt_forest']/spawn[@entitygroup='EnemyAnimalsBurntForestNight']/@respawndelay">2.8,4.9,3.78,2.8,1.82,0.98</set>
+  <set xpath="/spawning/biome[@name='burnt_forest']/spawn[@entitygroup='EnemyVultureBurntForestNight']/@respawndelay">2.8,4.9,3.78,2.8,1.82,0.98</set>
+
   <!-- Desert -->
-  <set xpath="/spawning/biome[@name='desert']/spawn[@entitygroup='EnemyAnimalsDesert']/@respawndelay">4</set>
-  
+  <set xpath="/spawning/biome[@name='desert']/spawn[@entitygroup='EnemyAnimalsDesert']/@respawndelay">3.5,6.125,4.725,3.5,2.275,1.225</set>
+  <set xpath="/spawning/biome[@name='desert']/spawn[@entitygroup='EnemyVultureDesert']/@respawndelay">3.5,6.125,4.725,3.5,2.275,1.225</set>
+  <set xpath="/spawning/biome[@name='desert']/spawn[@entitygroup='EnemyAnimalsDesertNight']/@respawndelay">2.1,3.675,2.835,2.1,1.365,0.735</set>
+
   <!-- Wasteland -->
-  <set xpath="/spawning/biome[@name='wasteland']/spawn[@entitygroup='EnemyAnimalsWasteland']/@respawndelay">1.3</set>
-  
+  <set xpath="/spawning/biome[@name='wasteland']/spawn[@entitygroup='EnemyAnimalsWasteland']/@respawndelay">1.9,3.325,2.565,1.9,1.235,0.665</set>
+  <set xpath="/spawning/biome[@name='wasteland']/spawn[@entitygroup='EnemyAnimalsWastelandNight']/@respawndelay">1.6,2.8,2.16,1.6,1.04,0.56</set>
+
   <!-- Snow -->
-  <set xpath="/spawning/biome[@name='snow']/spawn[@entitygroup='EnemyAnimalsSnow']/@respawndelay">3.5</set>
+  <set xpath="/spawning/biome[@name='snow']/spawn[@entitygroup='EnemyAnimalsSnow']/@respawndelay">2.9,5.075,3.915,2.9,1.885,1.015</set>
+  <set xpath="/spawning/biome[@name='snow']/spawn[@entitygroup='EnemyAnimalsSnowNight']/@respawndelay">1.8,3.15,2.43,1.8,1.17,0.63</set>
 </configs>
