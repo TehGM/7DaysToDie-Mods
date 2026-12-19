@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<xml>
+  <Name value="RemoveMutatedSpit" />
+  <DisplayName value="Remove Mutated Spit" />
+  <Description value="Stops Mutated zombies from spitting. They'll only use melee attacks." />
+  <Author value="TehGM" />
+  <Version value="1.0.0" />
+  <Website value="https://github.com/TehGM/7DaysToDie-Mods" />
+</xml>

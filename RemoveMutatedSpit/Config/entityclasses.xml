@@ -1,0 +1,3 @@
+<configs>
+  <csv xpath="/entity_classes/entity_class[starts-with(@name, 'zombieMutated')]/property[@name='AITask']/@value" op="remove" delim="|">RangedAttackTarget*</csv>
+</configs>
